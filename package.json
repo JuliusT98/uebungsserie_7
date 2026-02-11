@@ -1,0 +1,17 @@
+{
+  "name": "s3-file-share",
+  "version": "1.0.0",
+  "description": "File sharing app using S3 and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.790.0",
+    "@aws-sdk/s3-request-presigner": "^3.790.0",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>S3 File Share</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Dateien teilen</h1>
+      <p class="muted">
+        Lade eine oder mehrere Dateien hoch. Danach bekommst du pro Datei einen
+        Download-Link.
+      </p>
+
+      <section class="card">
+        <form id="uploadForm">
+          <label for="files">Dateien auswählen</label>
+          <input id="files" name="files" type="file" multiple required />
+          <button type="submit" id="uploadButton">Hochladen</button>
+        </form>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="card">
+        <div class="listHeader">
+          <h2>Hochgeladene Dateien</h2>
+          <button id="refreshButton" type="button">Aktualisieren</button>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Datei</th>
+              <th>Groesse</th>
+              <th>Zuletzt geaendert</th>
+              <th>Downloads</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody id="filesTableBody"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/script.js"></script>
+  </body>
+</html>
